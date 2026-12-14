@@ -62,7 +62,7 @@ Hosts that are used to provide Docker services.  Following are where they are to
     - Jellyfin
 
 # Local Code
-    Links to code on local device
+    Links to code on local device.  Repos specific instructions (eg. .agents/*) should be saved to the repo not ~/homerepo
 
-    ~/code/ansible-veralto  Ansible on veralot
+    ~/code/ansible-veralto/ansible-deployment  Ansible on veraloto
  
